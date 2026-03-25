@@ -1,7 +1,7 @@
 import parascode as pc
 x = pc.render('CODING', colors=['cyan', 'magenta'], align='center', font='block')
 print(x)
-pc.cprint("green tg - @Aotpy ! channel - @obitostuffs reset")
+pc.cprint("green tg - @Aotpy ! channel - @obitostuffs reset\n")
 
 links = {
     "1": ("HTML", "https://html.com"),
